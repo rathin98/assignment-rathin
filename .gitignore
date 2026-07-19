@@ -1,0 +1,23 @@
+# Local environment files
+.env
+.env.local
+.DS_Store
+
+# IDE and Editor directories
+.idea/
+.vscode/
+*.swp
+
+# Agent and CLI generated files
+.agents/
+.playwright-cli/
+npx_output.txt
+skills-lock.json
+tasks.md
+implementation_plan.md
+walkthrough.md
+scratch/
+brain/
+
+# Testing
+.phpunit.result.cache
